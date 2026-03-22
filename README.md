@@ -27,7 +27,7 @@ Here are some ideas to get you started:
   <img src="https://komarev.com/ghpvc/?username=aaryanmehta26&label=Profile%20views&color=0e75b6&style=flat" alt="aaryanmehta26" /> 
 </p>
 
-- 🔭 I’m currently doing my masters in Business Information System from <a href="https://www.torrens.edu.au/" target="_blank">_Torrens University, Australia_</a>
+- 🔭 Graduated with my masters in Business Information System from <a href="https://www.torrens.edu.au/" target="_blank">_Torrens University, Australia_</a>
 
 - 🌱 I’m currently learning _other Technologies like : Next.js, React-Native, etc._
 
